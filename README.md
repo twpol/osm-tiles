@@ -14,6 +14,11 @@ A test page for any OpenStreetMap tags is at https://osm-tiles.james-ross.co.uk/
 
 [![Build status](https://ci.appveyor.com/api/projects/status/n7l46b5cjdrxhtmg?svg=true)](https://ci.appveyor.com/project/twpol/osm-tiles)
 
+## Policies
+
+- No AI/LLM use of any kind.
+- No bigotry of any kind.
+
 ## Road overlay
 
 This tile set is an overlay (meaning the tiles are transparent where there is no data) which renders roads (highways) from OpenStreetMap according to their various tags, including:
